@@ -70,7 +70,8 @@
 | Путь | Что это |
 |---|---|
 | [lab2.ipynb](lab2.ipynb) | Реализация решения с выводами |
-| [report/report.pdf](report/report.pdf) | Отчёт || [data_part_B/Dry_Bean_Dataset.xlsx](data_part_B/Dry_Bean_Dataset.xlsx) | Dry Bean Dataset, копия с [UCI](https://archive.ics.uci.edu/dataset/602/dry+bean+dataset). Описание в [Dry_Bean_Dataset.txt](data_part_B/Dry_Bean_Dataset.txt) |
+| [report/report.pdf](report/report.pdf) | Отчёт |
+| [data_part_B/Dry_Bean_Dataset.xlsx](data_part_B/Dry_Bean_Dataset.xlsx) | Dry Bean Dataset, копия с [UCI](https://archive.ics.uci.edu/dataset/602/dry+bean+dataset). Описание в [Dry_Bean_Dataset.txt](data_part_B/Dry_Bean_Dataset.txt) |
 | [data_part_C/SeoulBikeData.csv](data_part_C/SeoulBikeData.csv) | Seoul Bike Sharing Demand, копия с [UCI](https://archive.ics.uci.edu/dataset/560/seoul+bike+sharing+demand) |
 
 Данные части A берутся из папки [lab1](../lab1).
